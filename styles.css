@@ -18,3 +18,74 @@
   width: auto;
   display: block;
 }
+.collab-form {
+  max-width: 560px;
+  margin: 28px auto 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  position: relative;
+  z-index: 2;
+}
+
+.collab-form[hidden] {
+  display: none;
+}
+
+.collab-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.collab-form input,
+.collab-form textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(11, 23, 40, 0.78);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.collab-form input:focus,
+.collab-form textarea:focus {
+  border-color: #38bdf8;
+}
+
+.collab-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
+}
+
+.collab-cancel {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 8px 12px;
+}
+
+.collab-cancel:hover {
+  color: #ffffff;
+}
+
+.collab-status {
+  font-size: 0.9rem;
+  color: #7dd3fc;
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .collab-grid {
+    grid-template-columns: 1fr;
+  }
+}
