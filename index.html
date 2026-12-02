@@ -235,7 +235,25 @@
         <p class="eyebrow">LET'S EXPLORE WHAT'S POSSIBLE</p>
         <h2>Better ideas begin<br>with a <em>conversation.</em></h2>
         <p class="collab-copy">We welcome conversations with researchers, academic institutions, healthcare organisations, life-science teams and technology collaborators.</p>
-        <a class="button button-light" href="mailto:vikas.iitpatna@gmail.com?subject=Collaboration%20with%20ANVIRA">Connect with ANVIRA <span>↗</span></a>
+
+        <button type="button" class="button button-light" id="openCollabForm">
+          Connect with ANVIRA <span>↗</span>
+        </button>
+
+        <form class="collab-form" id="collabForm" hidden>
+          <div class="collab-grid">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Work or Institutional Email" required>
+          </div>
+          <input type="text" name="organization" placeholder="Institution / Organization (Optional)">
+          <textarea name="message" rows="4" placeholder="Briefly describe your research, partnership, or project inquiry..." required></textarea>
+          <div class="collab-actions">
+            <button type="submit" class="button button-light">Send Inquiry <span>↗</span></button>
+            <button type="button" class="collab-cancel" id="closeCollabForm">Cancel</button>
+          </div>
+          <p class="collab-status" id="collabStatus" aria-live="polite"></p>
+        </form>
+
         <div class="collab-foot"><span>RESEARCH • TECHNOLOGY • PARTNERSHIPS</span><span>INDIA / GLOBAL OUTLOOK</span></div>
       </div>
     </section>
@@ -243,7 +261,10 @@
 
   <footer class="footer">
     <div class="container footer-main">
-      <a class="brand footer-brand" href="#top"><span class="brand-mark">A<span></span></span><span class="brand-name">ANVIRA<small>MEDICAL AI & BIOTECHNOLOGY</small></span></a>
+      <a class="brand footer-brand" href="#top">
+        <img src="Code_Generated_Image.png" alt="ANVIRA Logo" class="site-logo">
+        <span class="brand-name">ANVIRA<small>MEDICAL AI & BIOTECHNOLOGY</small></span>
+      </a>
       <p>Intelligence for a healthier future.</p>
       <div class="footer-links"><a href="#about">About</a><a href="#technology">Technology</a><a href="#research">Research</a><a href="#contact">Contact</a></div>
     </div>
